@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Gym Registration Form</title>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <h1>Gym Registration Form</h1>
+        <p>Welcome in our ProEvoGym!</p>
+        <p>Please fill out our registration form</p>
+        <form id="registration_form">
+            <fieldset>
+                <legend>ProEvoGym</legend>
+                <fieldset>
+                    <legend>Personal Info</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="number">Number</label>
+                    <input type="number" id="age" name="age" value="age" min="16" max="80" required>
+                    
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Membership</legend>
+                    <label for="dropdown">Choose one:</label>
+                    <select id="dropdown" name="choice" required>
+                        <option value="" disabled selected>-- Select --</option>
+                        <option value="basic">Basic</option>
+                        <option value="standard">Standard</option>
+                        <option value="premium">Premium</option>
+                    </select>
+                    <p>Payment:</p>
+                    <input type="radio" id="monthly" name="payment" value="monthly" required>
+                    <label for="monthly">Monthly</label>
+                    <input type="radio" id="yearly" name="payment" value="yearly">
+                    <label for="yearly">Yearly</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Extras</legend>
+                    <input type="checkbox" id="sauna" name="extras" value="sauna">
+                    <label for="sauna">Sauna</label>
+                    <input type="checkbox" id="pt" name="extras" value="pt">
+                    <label for="pt">Personal Trainer</label>
+                    <input type="checkbox" id="dietplan" name="extras" value="dietplan">
+                    <label for="dietplan">Diet Plan</label>
+<br><br>
+                    <label for="comments">Comments:</label>
+                    <textarea id="comments" name="comments" placeholder="Your comments..." rows="5" cols="50"></textarea>
+                
+
+                </fieldset>
+
+                <button id="submit" type="submit">Submit</button>
+
+
+            </fieldset>
+
+            <table id="pricelist">
+                <caption>Membership Plans</caption>
+                <thead>
+                    <tr>
+                        <th>Plan</th>
+                        <th>Price</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Basic</td>
+                        <td>15.00$</td>
+                        <td>1 month</td>
+                    </tr>
+                    <tr>
+                        <td>Standard</td>
+                        <td>25.00$</td>
+                        <td>3 months</td>
+                    </tr>
+                    <tr>
+                        <td>Premium</td>
+                        <td>80.00$</td>
+                        <td>12 months</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <td colspan="3">All prices inclde VAT</td>
+                </tfoot>
+            </table>
+
+
+        </form>
+    </body>
+
+</html>
